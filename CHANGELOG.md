@@ -1,3 +1,9 @@
+# v1.2.0
+
+ - Vereis Quarto >= 1.11.0: pas vanaf die versie rendert Quarto het logo
+   correct op geneste pagina's (bv. `rapporten/test.qmd`) in website- en
+   andere projecttypes (quarto-dev/quarto-cli#15002)
+
 # v1.1.0
 
  - Registreer Flanders Art Sans rechtstreeks in `_brand.yml`
